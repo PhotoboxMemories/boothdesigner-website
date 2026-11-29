@@ -2083,4 +2083,6 @@ I18N.add('it', {
 "JUNGGESELLINNENABSCHIED": "ADDIO AL NUBILATO",
 "LAURAS JGA": "ADDIO AL NUBILATO DI LAURA",
 "#hennenparty": "#festadellegalline",
+"Blaudruck": "Stampa indaco",
+"#henristaufe": "#battesimodihenri",
 });

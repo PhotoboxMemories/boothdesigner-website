@@ -2083,4 +2083,6 @@ I18N.add('es', {
 "JUNGGESELLINNENABSCHIED": "DESPEDIDA DE SOLTERA",
 "LAURAS JGA": "LA DESPEDIDA DE LAURA",
 "#hennenparty": "#fiestadegallinas",
+"Blaudruck": "Estampado índigo",
+"#henristaufe": "#bautizodehenri",
 });

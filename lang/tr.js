@@ -2084,4 +2084,6 @@ I18N.add('tr', {
 "JUNGGESELLINNENABSCHIED": "BEKARLIĞA VEDA",
 "LAURAS JGA": "LAURA'NIN PARTİSİ",
 "#hennenparty": "#tavukpartisi",
+"Blaudruck": "Çivit Baskı",
+"#henristaufe": "#henrininvaftizi",
 });

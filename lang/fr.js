@@ -2083,4 +2083,6 @@ I18N.add('fr', {
 "JUNGGESELLINNENABSCHIED": "ENTERREMENT DE VIE DE JEUNE FILLE",
 "LAURAS JGA": "EVJF DE LAURA",
 "#hennenparty": "#fetedespoules",
+"Blaudruck": "Impression indigo",
+"#henristaufe": "#baptemedehenri",
 });

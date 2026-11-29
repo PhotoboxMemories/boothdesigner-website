@@ -2083,4 +2083,6 @@ I18N.add('en', {
 "JUNGGESELLINNENABSCHIED": "HEN PARTY",
 "LAURAS JGA": "LAURA'S HEN DO",
 "#hennenparty": "#henparty",
+"Blaudruck": "Indigo Print",
+"#henristaufe": "#henrischristening",
 });
