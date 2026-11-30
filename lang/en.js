@@ -2085,4 +2085,6 @@ I18N.add('en', {
 "#hennenparty": "#henparty",
 "Blaudruck": "Indigo Print",
 "#henristaufe": "#henrischristening",
+"Sternenband": "Star Ribbon",
+"#lindnerfeiert": "#lindnercelebrates",
 });

@@ -2085,4 +2085,6 @@ I18N.add('fr', {
 "#hennenparty": "#fetedespoules",
 "Blaudruck": "Impression indigo",
 "#henristaufe": "#baptemedehenri",
+"Sternenband": "Ruban d'étoiles",
+"#lindnerfeiert": "#lindnerfaitlafete",
 });

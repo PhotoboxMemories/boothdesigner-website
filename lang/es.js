@@ -2085,4 +2085,6 @@ I18N.add('es', {
 "#hennenparty": "#fiestadegallinas",
 "Blaudruck": "Estampado índigo",
 "#henristaufe": "#bautizodehenri",
+"Sternenband": "Cinta de estrellas",
+"#lindnerfeiert": "#lindnercelebra",
 });

@@ -2086,4 +2086,6 @@ I18N.add('tr', {
 "#hennenparty": "#tavukpartisi",
 "Blaudruck": "Çivit Baskı",
 "#henristaufe": "#henrininvaftizi",
+"Sternenband": "Yıldız Şeridi",
+"#lindnerfeiert": "#lindnerkutluyor",
 });

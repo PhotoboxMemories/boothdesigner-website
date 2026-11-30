@@ -2085,4 +2085,6 @@ I18N.add('it', {
 "#hennenparty": "#festadellegalline",
 "Blaudruck": "Stampa indaco",
 "#henristaufe": "#battesimodihenri",
+"Sternenband": "Nastro di stelle",
+"#lindnerfeiert": "#lindnerfesteggia",
 });
