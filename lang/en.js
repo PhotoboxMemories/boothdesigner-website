@@ -2087,4 +2087,6 @@ I18N.add('en', {
 "#henristaufe": "#henrischristening",
 "Sternenband": "Star Ribbon",
 "#lindnerfeiert": "#lindnercelebrates",
+"WINTERFEST 2027": "WINTER PARTY 2027",
+"#huettenabend27": "#cabinnight27",
 });

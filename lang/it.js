@@ -2087,4 +2087,6 @@ I18N.add('it', {
 "#henristaufe": "#battesimodihenri",
 "Sternenband": "Nastro di stelle",
 "#lindnerfeiert": "#lindnerfesteggia",
+"WINTERFEST 2027": "FESTA D'INVERNO 2027",
+"#huettenabend27": "#seratabaita27",
 });

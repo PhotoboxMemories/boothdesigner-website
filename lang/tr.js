@@ -2088,4 +2088,6 @@ I18N.add('tr', {
 "#henristaufe": "#henrininvaftizi",
 "Sternenband": "Yıldız Şeridi",
 "#lindnerfeiert": "#lindnerkutluyor",
+"WINTERFEST 2027": "KIŞ ŞENLİĞİ 2027",
+"#huettenabend27": "#dagevigecesi27",
 });

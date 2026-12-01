@@ -2087,4 +2087,6 @@ I18N.add('fr', {
 "#henristaufe": "#baptemedehenri",
 "Sternenband": "Ruban d'étoiles",
 "#lindnerfeiert": "#lindnerfaitlafete",
+"WINTERFEST 2027": "FÊTE D'HIVER 2027",
+"#huettenabend27": "#soireechalet27",
 });

@@ -2087,4 +2087,6 @@ I18N.add('es', {
 "#henristaufe": "#bautizodehenri",
 "Sternenband": "Cinta de estrellas",
 "#lindnerfeiert": "#lindnercelebra",
+"WINTERFEST 2027": "FIESTA DE INVIERNO 2027",
+"#huettenabend27": "#nochecabana27",
 });
