@@ -2089,4 +2089,8 @@ I18N.add('en', {
 "#lindnerfeiert": "#lindnercelebrates",
 "WINTERFEST 2027": "WINTER PARTY 2027",
 "#huettenabend27": "#cabinnight27",
+"Kopfüber": "Upside Down",
+"Kopfüber!": "Upside Down!",
+"SILVESTERPARTY": "NEW YEAR'S EVE PARTY",
+"#kopfueber2027": "#upsidedown2027",
 });

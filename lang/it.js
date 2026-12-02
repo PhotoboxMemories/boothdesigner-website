@@ -2089,4 +2089,8 @@ I18N.add('it', {
 "#lindnerfeiert": "#lindnerfesteggia",
 "WINTERFEST 2027": "FESTA D'INVERNO 2027",
 "#huettenabend27": "#seratabaita27",
+"Kopfüber": "A testa in giù",
+"Kopfüber!": "A testa in giù!",
+"SILVESTERPARTY": "FESTA DI CAPODANNO",
+"#kopfueber2027": "#testaingiu2027",
 });

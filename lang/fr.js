@@ -2089,4 +2089,8 @@ I18N.add('fr', {
 "#lindnerfeiert": "#lindnerfaitlafete",
 "WINTERFEST 2027": "FÊTE D'HIVER 2027",
 "#huettenabend27": "#soireechalet27",
+"Kopfüber": "Tête en bas",
+"Kopfüber!": "Tête en bas !",
+"SILVESTERPARTY": "SOIRÉE DU RÉVEILLON",
+"#kopfueber2027": "#teteenbas2027",
 });

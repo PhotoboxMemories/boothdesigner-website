@@ -2089,4 +2089,8 @@ I18N.add('es', {
 "#lindnerfeiert": "#lindnercelebra",
 "WINTERFEST 2027": "FIESTA DE INVIERNO 2027",
 "#huettenabend27": "#nochecabana27",
+"Kopfüber": "Boca abajo",
+"Kopfüber!": "¡Boca abajo!",
+"SILVESTERPARTY": "FIESTA DE NOCHEVIEJA",
+"#kopfueber2027": "#bocaabajo2027",
 });

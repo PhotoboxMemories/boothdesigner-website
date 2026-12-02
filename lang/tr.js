@@ -2090,4 +2090,8 @@ I18N.add('tr', {
 "#lindnerfeiert": "#lindnerkutluyor",
 "WINTERFEST 2027": "KIŞ ŞENLİĞİ 2027",
 "#huettenabend27": "#dagevigecesi27",
+"Kopfüber": "Baş Aşağı",
+"Kopfüber!": "Baş aşağı!",
+"SILVESTERPARTY": "YILBAŞI PARTİSİ",
+"#kopfueber2027": "#basasagi2027",
 });
