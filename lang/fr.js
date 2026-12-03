@@ -2093,4 +2093,6 @@ I18N.add('fr', {
 "Kopfüber!": "Tête en bas !",
 "SILVESTERPARTY": "SOIRÉE DU RÉVEILLON",
 "#kopfueber2027": "#teteenbas2027",
+"Windrädchen": "Petits moulins à vent",
+"#idasschulstart": "#larentreedida",
 });

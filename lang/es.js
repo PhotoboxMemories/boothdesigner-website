@@ -2093,4 +2093,6 @@ I18N.add('es', {
 "Kopfüber!": "¡Boca abajo!",
 "SILVESTERPARTY": "FIESTA DE NOCHEVIEJA",
 "#kopfueber2027": "#bocaabajo2027",
+"Windrädchen": "Molinillos de viento",
+"#idasschulstart": "#elcoledeida",
 });

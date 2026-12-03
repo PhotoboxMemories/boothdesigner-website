@@ -2094,4 +2094,6 @@ I18N.add('tr', {
 "Kopfüber!": "Baş aşağı!",
 "SILVESTERPARTY": "YILBAŞI PARTİSİ",
 "#kopfueber2027": "#basasagi2027",
+"Windrädchen": "Rüzgârgülleri",
+"#idasschulstart": "#idaokulda",
 });

@@ -2093,4 +2093,6 @@ I18N.add('it', {
 "Kopfüber!": "A testa in giù!",
 "SILVESTERPARTY": "FESTA DI CAPODANNO",
 "#kopfueber2027": "#testaingiu2027",
+"Windrädchen": "Girandole",
+"#idasschulstart": "#idaascuola",
 });

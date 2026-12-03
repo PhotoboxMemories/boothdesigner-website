@@ -2093,4 +2093,6 @@ I18N.add('en', {
 "Kopfüber!": "Upside Down!",
 "SILVESTERPARTY": "NEW YEAR'S EVE PARTY",
 "#kopfueber2027": "#upsidedown2027",
+"Windrädchen": "Pinwheels",
+"#idasschulstart": "#idasfirstday",
 });
