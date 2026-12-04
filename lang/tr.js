@@ -2096,4 +2096,6 @@ I18N.add('tr', {
 "#kopfueber2027": "#basasagi2027",
 "Windrädchen": "Rüzgârgülleri",
 "#idasschulstart": "#idaokulda",
+"Mixtape": "Mixtape",
+"#mariesmixtape": "#marieninkaseti",
 });

@@ -2095,4 +2095,6 @@ I18N.add('fr', {
 "#kopfueber2027": "#teteenbas2027",
 "Windrädchen": "Petits moulins à vent",
 "#idasschulstart": "#larentreedida",
+"Mixtape": "Mixtape",
+"#mariesmixtape": "#lamixtapedemarie",
 });

@@ -2095,4 +2095,6 @@ I18N.add('it', {
 "#kopfueber2027": "#testaingiu2027",
 "Windrädchen": "Girandole",
 "#idasschulstart": "#idaascuola",
+"Mixtape": "Mixtape",
+"#mariesmixtape": "#ilmixtapedimarie",
 });

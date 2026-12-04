@@ -2095,4 +2095,6 @@ I18N.add('es', {
 "#kopfueber2027": "#bocaabajo2027",
 "Windrädchen": "Molinillos de viento",
 "#idasschulstart": "#elcoledeida",
+"Mixtape": "Mixtape",
+"#mariesmixtape": "#elmixtapedemarie",
 });
