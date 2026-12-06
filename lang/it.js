@@ -2097,4 +2097,6 @@ I18N.add('it', {
 "#idasschulstart": "#idaascuola",
 "Mixtape": "Mixtape",
 "#mariesmixtape": "#ilmixtapedimarie",
+"Schneckenliebe": "Amore di lumache",
+"#langsamabersicher": "#pianomasicuro",
 });

@@ -2097,4 +2097,6 @@ I18N.add('fr', {
 "#idasschulstart": "#larentreedida",
 "Mixtape": "Mixtape",
 "#mariesmixtape": "#lamixtapedemarie",
+"Schneckenliebe": "Amour d’escargots",
+"#langsamabersicher": "#lentementmaissurement",
 });

@@ -2098,4 +2098,6 @@ I18N.add('tr', {
 "#idasschulstart": "#idaokulda",
 "Mixtape": "Mixtape",
 "#mariesmixtape": "#marieninkaseti",
+"Schneckenliebe": "Salyangoz Aşkı",
+"#langsamabersicher": "#yavasamaemin",
 });
