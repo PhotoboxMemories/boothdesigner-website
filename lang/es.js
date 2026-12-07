@@ -2099,4 +2099,6 @@ I18N.add('es', {
 "#mariesmixtape": "#elmixtapedemarie",
 "Schneckenliebe": "Amor de caracoles",
 "#langsamabersicher": "#despacioperoseguro",
+"Stechpalme": "Acebo",
+"#bergersweihnacht": "#navidadconlosberger",
 });

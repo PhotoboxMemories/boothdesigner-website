@@ -2099,4 +2099,6 @@ I18N.add('en', {
 "#mariesmixtape": "#mariesmixtape",
 "Schneckenliebe": "Snail Love",
 "#langsamabersicher": "#slowbutsure",
+"Stechpalme": "Holly",
+"#bergersweihnacht": "#christmaswiththebergers",
 });

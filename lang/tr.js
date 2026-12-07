@@ -2100,4 +2100,6 @@ I18N.add('tr', {
 "#mariesmixtape": "#marieninkaseti",
 "Schneckenliebe": "Salyangoz Aşkı",
 "#langsamabersicher": "#yavasamaemin",
+"Stechpalme": "Çobanpüskülü",
+"#bergersweihnacht": "#bergerlerlenoel",
 });

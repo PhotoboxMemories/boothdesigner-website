@@ -2099,4 +2099,6 @@ I18N.add('fr', {
 "#mariesmixtape": "#lamixtapedemarie",
 "Schneckenliebe": "Amour d’escargots",
 "#langsamabersicher": "#lentementmaissurement",
+"Stechpalme": "Houx",
+"#bergersweihnacht": "#noelchezlesberger",
 });

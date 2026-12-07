@@ -2099,4 +2099,6 @@ I18N.add('it', {
 "#mariesmixtape": "#ilmixtapedimarie",
 "Schneckenliebe": "Amore di lumache",
 "#langsamabersicher": "#pianomasicuro",
+"Stechpalme": "Agrifoglio",
+"#bergersweihnacht": "#nataleconiberger",
 });
