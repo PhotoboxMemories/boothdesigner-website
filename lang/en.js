@@ -2101,4 +2101,6 @@ I18N.add('en', {
 "#langsamabersicher": "#slowbutsure",
 "Stechpalme": "Holly",
 "#bergersweihnacht": "#christmaswiththebergers",
+"Birkengrün": "Birch Green",
+"#emilskonfi": "#emilsconfirmation",
 });

@@ -2101,4 +2101,6 @@ I18N.add('it', {
 "#langsamabersicher": "#pianomasicuro",
 "Stechpalme": "Agrifoglio",
 "#bergersweihnacht": "#nataleconiberger",
+"Birkengrün": "Verde betulla",
+"#emilskonfi": "#cresimadiemil",
 });

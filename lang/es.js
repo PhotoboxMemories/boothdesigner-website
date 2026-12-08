@@ -2101,4 +2101,6 @@ I18N.add('es', {
 "#langsamabersicher": "#despacioperoseguro",
 "Stechpalme": "Acebo",
 "#bergersweihnacht": "#navidadconlosberger",
+"Birkengrün": "Verde abedul",
+"#emilskonfi": "#confirmaciondeemil",
 });

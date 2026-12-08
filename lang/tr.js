@@ -2102,4 +2102,6 @@ I18N.add('tr', {
 "#langsamabersicher": "#yavasamaemin",
 "Stechpalme": "Çobanpüskülü",
 "#bergersweihnacht": "#bergerlerlenoel",
+"Birkengrün": "Huş Yeşili",
+"#emilskonfi": "#emilinkonfirmasyonu",
 });
