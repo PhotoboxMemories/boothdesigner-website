@@ -2104,4 +2104,6 @@ I18N.add('tr', {
 "#bergersweihnacht": "#bergerlerlenoel",
 "Birkengrün": "Huş Yeşili",
 "#emilskonfi": "#emilinkonfirmasyonu",
+"Paradiesvögel": "Cennet Kuşları",
+"#paradiesvoegel27": "#cennetkuslari27",
 });

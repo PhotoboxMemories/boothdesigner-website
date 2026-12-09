@@ -2103,4 +2103,6 @@ I18N.add('it', {
 "#bergersweihnacht": "#nataleconiberger",
 "Birkengrün": "Verde betulla",
 "#emilskonfi": "#cresimadiemil",
+"Paradiesvögel": "Uccelli del paradiso",
+"#paradiesvoegel27": "#uccellidelparadiso27",
 });

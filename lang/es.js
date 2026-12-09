@@ -2103,4 +2103,6 @@ I18N.add('es', {
 "#bergersweihnacht": "#navidadconlosberger",
 "Birkengrün": "Verde abedul",
 "#emilskonfi": "#confirmaciondeemil",
+"Paradiesvögel": "Aves del paraíso",
+"#paradiesvoegel27": "#avesdelparaiso27",
 });
