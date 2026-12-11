@@ -2105,4 +2105,6 @@ I18N.add('it', {
 "#emilskonfi": "#cresimadiemil",
 "Paradiesvögel": "Uccelli del paradiso",
 "#paradiesvoegel27": "#uccellidelparadiso27",
+"Lupinen": "Lupini",
+"#clarasKommunion": "#comunionediclara",
 });

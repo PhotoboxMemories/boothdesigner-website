@@ -2105,4 +2105,6 @@ I18N.add('es', {
 "#emilskonfi": "#confirmaciondeemil",
 "Paradiesvögel": "Aves del paraíso",
 "#paradiesvoegel27": "#avesdelparaiso27",
+"Lupinen": "Altramuces",
+"#clarasKommunion": "#comuniondeclara",
 });

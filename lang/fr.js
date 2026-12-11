@@ -2105,4 +2105,6 @@ I18N.add('fr', {
 "#emilskonfi": "#confirmationdemil",
 "Paradiesvögel": "Oiseaux de paradis",
 "#paradiesvoegel27": "#oiseauxdeparadis27",
+"Lupinen": "Lupins",
+"#clarasKommunion": "#communiondeclara",
 });

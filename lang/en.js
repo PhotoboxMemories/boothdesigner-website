@@ -2105,4 +2105,6 @@ I18N.add('en', {
 "#emilskonfi": "#emilsconfirmation",
 "Paradiesvögel": "Birds of Paradise",
 "#paradiesvoegel27": "#birdsofparadise27",
+"Lupinen": "Lupines",
+"#clarasKommunion": "#clarascommunion",
 });

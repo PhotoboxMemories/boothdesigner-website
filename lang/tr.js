@@ -2106,4 +2106,6 @@ I18N.add('tr', {
 "#emilskonfi": "#emilinkonfirmasyonu",
 "Paradiesvögel": "Cennet Kuşları",
 "#paradiesvoegel27": "#cennetkuslari27",
+"Lupinen": "Lupinler",
+"#clarasKommunion": "#claranınkomünyonu",
 });
