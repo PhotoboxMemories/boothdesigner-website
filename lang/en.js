@@ -2107,4 +2107,7 @@ I18N.add('en', {
 "#paradiesvoegel27": "#birdsofparadise27",
 "Lupinen": "Lupines",
 "#clarasKommunion": "#clarascommunion",
+"Rampenlicht": "Spotlight",
+"BÜHNE FREI FÜR": "ON STAGE",
+"Sophie wird 40": "Sophie turns 40",
 });

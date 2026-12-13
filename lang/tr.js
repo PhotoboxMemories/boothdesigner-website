@@ -2108,4 +2108,7 @@ I18N.add('tr', {
 "#paradiesvoegel27": "#cennetkuslari27",
 "Lupinen": "Lupinler",
 "#clarasKommunion": "#claranınkomünyonu",
+"Rampenlicht": "Sahne Işıkları",
+"BÜHNE FREI FÜR": "SAHNEDE",
+"Sophie wird 40": "Sophie 40 yaşında",
 });

@@ -2107,4 +2107,7 @@ I18N.add('fr', {
 "#paradiesvoegel27": "#oiseauxdeparadis27",
 "Lupinen": "Lupins",
 "#clarasKommunion": "#communiondeclara",
+"Rampenlicht": "Feux de la rampe",
+"BÜHNE FREI FÜR": "EN SCÈNE",
+"Sophie wird 40": "Sophie fête ses 40 ans",
 });

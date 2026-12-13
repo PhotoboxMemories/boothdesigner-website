@@ -2107,4 +2107,7 @@ I18N.add('it', {
 "#paradiesvoegel27": "#uccellidelparadiso27",
 "Lupinen": "Lupini",
 "#clarasKommunion": "#comunionediclara",
+"Rampenlicht": "Luci della ribalta",
+"BÜHNE FREI FÜR": "SUL PALCO",
+"Sophie wird 40": "Sophie compie 40 anni",
 });
