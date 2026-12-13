@@ -2121,4 +2121,10 @@ I18N.add('en', {
 "FEIERN NACH PLAN": "PARTY BY PLAN",
 "4. Juni 2027": "4 June 2027",
 "9. Februar 2027": "9 February 2027",
+"Amethyst & Gold": "Amethyst & Gold",
+"Smaragdmarmor": "Emerald Marble",
+"Navy & Silber": "Navy & Silver",
+"LENA WIRD 30": "LENA TURNS 30",
+"Anna & Jonas": "Anna & Jonas",
+"Weihnachtsfeier": "Christmas Party",
 });

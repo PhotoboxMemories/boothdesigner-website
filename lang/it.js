@@ -2121,4 +2121,10 @@ I18N.add('it', {
 "FEIERN NACH PLAN": "FESTA SECONDO IL PIANO",
 "4. Juni 2027": "4 giugno 2027",
 "9. Februar 2027": "9 febbraio 2027",
+"Amethyst & Gold": "Ametista e oro",
+"Smaragdmarmor": "Marmo smeraldo",
+"Navy & Silber": "Blu navy e argento",
+"LENA WIRD 30": "LENA COMPIE 30 ANNI",
+"Anna & Jonas": "Anna e Jonas",
+"Weihnachtsfeier": "Festa di Natale",
 });

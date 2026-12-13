@@ -2122,4 +2122,10 @@ I18N.add('tr', {
 "FEIERN NACH PLAN": "PLANLI KUTLAMA",
 "4. Juni 2027": "4 Haziran 2027",
 "9. Februar 2027": "9 Şubat 2027",
+"Amethyst & Gold": "Ametist & Altın",
+"Smaragdmarmor": "Zümrüt Mermer",
+"Navy & Silber": "Lacivert & Gümüş",
+"LENA WIRD 30": "LENA 30 YAŞINDA",
+"Anna & Jonas": "Anna & Jonas",
+"Weihnachtsfeier": "Noel Partisi",
 });
