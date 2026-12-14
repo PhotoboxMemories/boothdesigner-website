@@ -2140,4 +2140,12 @@ I18N.add('fr', {
 "Mia wird 7": "Mia fête ses 7 ans",
 "TONIGHT WE SHINE": "CE SOIR ON BRILLE",
 "POP NIGHT": "POP NIGHT",
+"Santas Werkstatt": "L'atelier du Père Noël",
+"Santas Mantel": "Le manteau du Père Noël",
+"DJ Santa": "DJ Père Noël",
+"HO HO HO!": "HO HO HO !",
+"SANTA LEGT AUF": "PÈRE NOËL AUX PLATINES",
+"X-MAS PARTY": "X-MAS PARTY",
+"Weihnachtsmann & Geschenke": "Père Noël et cadeaux",
+"DJ Santa am Pult": "DJ Père Noël aux platines",
 });

@@ -2141,4 +2141,12 @@ I18N.add('tr', {
 "Mia wird 7": "Mia 7 yaşında",
 "TONIGHT WE SHINE": "BU GECE PARLIYORUZ",
 "POP NIGHT": "POP NIGHT",
+"Santas Werkstatt": "Noel Baba'nın Atölyesi",
+"Santas Mantel": "Noel Baba'nın Paltosu",
+"DJ Santa": "DJ Noel Baba",
+"HO HO HO!": "HO HO HO!",
+"SANTA LEGT AUF": "KABİNDE NOEL BABA",
+"X-MAS PARTY": "X-MAS PARTY",
+"Weihnachtsmann & Geschenke": "Noel Baba ve Hediyeler",
+"DJ Santa am Pult": "DJ Noel Baba kabinde",
 });

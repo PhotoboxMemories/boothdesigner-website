@@ -2140,4 +2140,12 @@ I18N.add('it', {
 "Mia wird 7": "Mia compie 7 anni",
 "TONIGHT WE SHINE": "STASERA SI BRILLA",
 "POP NIGHT": "POP NIGHT",
+"Santas Werkstatt": "L'officina di Babbo Natale",
+"Santas Mantel": "Il cappotto di Babbo Natale",
+"DJ Santa": "DJ Babbo Natale",
+"HO HO HO!": "OH OH OH!",
+"SANTA LEGT AUF": "BABBO NATALE ALLA CONSOLLE",
+"X-MAS PARTY": "X-MAS PARTY",
+"Weihnachtsmann & Geschenke": "Babbo Natale e regali",
+"DJ Santa am Pult": "DJ Babbo Natale alla consolle",
 });

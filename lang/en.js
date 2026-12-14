@@ -2140,4 +2140,12 @@ I18N.add('en', {
 "Mia wird 7": "Mia turns 7",
 "TONIGHT WE SHINE": "TONIGHT WE SHINE",
 "POP NIGHT": "POP NIGHT",
+"Santas Werkstatt": "Santa's Workshop",
+"Santas Mantel": "Santa's Coat",
+"DJ Santa": "DJ Santa",
+"HO HO HO!": "HO HO HO!",
+"SANTA LEGT AUF": "SANTA ON THE DECKS",
+"X-MAS PARTY": "X-MAS PARTY",
+"Weihnachtsmann & Geschenke": "Santa & Gifts",
+"DJ Santa am Pult": "DJ Santa at the Decks",
 });

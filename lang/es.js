@@ -2140,4 +2140,12 @@ I18N.add('es', {
 "Mia wird 7": "Mia cumple 7",
 "TONIGHT WE SHINE": "ESTA NOCHE BRILLAMOS",
 "POP NIGHT": "POP NIGHT",
+"Santas Werkstatt": "El taller de Papá Noel",
+"Santas Mantel": "El abrigo de Papá Noel",
+"DJ Santa": "DJ Papá Noel",
+"HO HO HO!": "¡JO JO JO!",
+"SANTA LEGT AUF": "PAPÁ NOEL PINCHA",
+"X-MAS PARTY": "X-MAS PARTY",
+"Weihnachtsmann & Geschenke": "Papá Noel y regalos",
+"DJ Santa am Pult": "DJ Papá Noel en la mesa",
 });
