@@ -2127,4 +2127,7 @@ I18N.add('en', {
 "LENA WIRD 30": "LENA TURNS 30",
 "Anna & Jonas": "Anna & Jonas",
 "Weihnachtsfeier": "Christmas Party",
+"Schildkrötenturm": "Turtle Tower",
+"GEMEINSAM GESCHAFFT": "WE DID IT TOGETHER",
+"Friedas Abi": "Frieda's Graduation",
 });

@@ -2127,4 +2127,7 @@ I18N.add('it', {
 "LENA WIRD 30": "LENA COMPIE 30 ANNI",
 "Anna & Jonas": "Anna e Jonas",
 "Weihnachtsfeier": "Festa di Natale",
+"Schildkrötenturm": "Torre di tartarughe",
+"GEMEINSAM GESCHAFFT": "INSIEME CE L’ABBIAMO FATTA",
+"Friedas Abi": "Diploma di Frieda",
 });

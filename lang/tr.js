@@ -2128,4 +2128,7 @@ I18N.add('tr', {
 "LENA WIRD 30": "LENA 30 YAŞINDA",
 "Anna & Jonas": "Anna & Jonas",
 "Weihnachtsfeier": "Noel Partisi",
+"Schildkrötenturm": "Kaplumbağa Kulesi",
+"GEMEINSAM GESCHAFFT": "BİRLİKTE BAŞARDIK",
+"Friedas Abi": "Frieda'nın Mezuniyeti",
 });
