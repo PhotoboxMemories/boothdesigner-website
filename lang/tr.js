@@ -2161,4 +2161,6 @@ I18N.add('tr', {
 "Marie & Finn": "Marie & Finn",
 "Sophie & Max": "Sophie & Max",
 "18. September 2027": "18 Eylül 2027",
+"Salbeiwolke": "Adaçayı bulutu",
+"Oh Baby": "Oh Baby",
 });

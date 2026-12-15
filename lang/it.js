@@ -2160,4 +2160,6 @@ I18N.add('it', {
 "Marie & Finn": "Marie & Finn",
 "Sophie & Max": "Sophie & Max",
 "18. September 2027": "18 settembre 2027",
+"Salbeiwolke": "Nuvola di salvia",
+"Oh Baby": "Oh Baby",
 });
