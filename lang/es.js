@@ -2162,4 +2162,11 @@ I18N.add('es', {
 "18. September 2027": "18 de septiembre de 2027",
 "Salbeiwolke": "Nube de salvia",
 "Oh Baby": "Oh Baby",
+"Schultütenglück": "Conos de alegría",
+"ERSTER SCHULTAG": "PRIMER DÍA DE COLE",
+"Paul": "Paul",
+"#paulsschulstart": "#primerdiadepaul",
+"Glyzinienregen": "Lluvia de glicinia",
+"Emilia": "Emilia",
+"#emiliastaufe": "#bautizoemilia",
 });

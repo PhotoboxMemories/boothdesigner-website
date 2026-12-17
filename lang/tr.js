@@ -2163,4 +2163,11 @@ I18N.add('tr', {
 "18. September 2027": "18 Eylül 2027",
 "Salbeiwolke": "Adaçayı bulutu",
 "Oh Baby": "Oh Baby",
+"Schultütenglück": "Okul külahı sevinci",
+"ERSTER SCHULTAG": "OKULUN İLK GÜNÜ",
+"Paul": "Paul",
+"#paulsschulstart": "#paulunilkokulgunu",
+"Glyzinienregen": "Mor salkım yağmuru",
+"Emilia": "Emilia",
+"#emiliastaufe": "#emiliavaftiz",
 });
