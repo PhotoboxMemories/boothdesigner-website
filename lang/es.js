@@ -2169,4 +2169,5 @@ I18N.add('es', {
 "Glyzinienregen": "Lluvia de glicinia",
 "Emilia": "Emilia",
 "#emiliastaufe": "#bautizoemilia",
+"Buntstiftleiter": "Escalera de lápices",
 });

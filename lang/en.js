@@ -2169,4 +2169,5 @@ I18N.add('en', {
 "Glyzinienregen": "Wisteria rain",
 "Emilia": "Emilia",
 "#emiliastaufe": "#emiliaschristening",
+"Buntstiftleiter": "Pencil ladder",
 });

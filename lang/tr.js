@@ -2170,4 +2170,5 @@ I18N.add('tr', {
 "Glyzinienregen": "Mor salkım yağmuru",
 "Emilia": "Emilia",
 "#emiliastaufe": "#emiliavaftiz",
+"Buntstiftleiter": "Kalem merdiveni",
 });

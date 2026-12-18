@@ -2169,4 +2169,5 @@ I18N.add('it', {
 "Glyzinienregen": "Pioggia di glicine",
 "Emilia": "Emilia",
 "#emiliastaufe": "#battesimoemilia",
+"Buntstiftleiter": "Scala di matite",
 });
