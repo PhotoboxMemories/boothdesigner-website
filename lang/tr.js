@@ -2171,4 +2171,6 @@ I18N.add('tr', {
 "Emilia": "Emilia",
 "#emiliastaufe": "#emiliavaftiz",
 "Buntstiftleiter": "Kalem merdiveni",
+"Zittergras": "Titrek çimen",
+"Lina": "Lina",
 });

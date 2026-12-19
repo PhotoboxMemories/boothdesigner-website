@@ -2170,4 +2170,6 @@ I18N.add('en', {
 "Emilia": "Emilia",
 "#emiliastaufe": "#emiliaschristening",
 "Buntstiftleiter": "Pencil ladder",
+"Zittergras": "Quaking grass",
+"Lina": "Lina",
 });

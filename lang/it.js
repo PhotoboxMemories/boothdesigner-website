@@ -2170,4 +2170,6 @@ I18N.add('it', {
 "Emilia": "Emilia",
 "#emiliastaufe": "#battesimoemilia",
 "Buntstiftleiter": "Scala di matite",
+"Zittergras": "Erba tremolina",
+"Lina": "Lina",
 });
