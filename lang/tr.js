@@ -2173,4 +2173,5 @@ I18N.add('tr', {
 "Buntstiftleiter": "Kalem merdiveni",
 "Zittergras": "Titrek çimen",
 "Lina": "Lina",
+"Beutelglück": "Kese mutluluğu",
 });

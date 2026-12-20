@@ -2172,4 +2172,5 @@ I18N.add('es', {
 "Buntstiftleiter": "Escalera de lápices",
 "Zittergras": "Hierba temblona",
 "Lina": "Lina",
+"Beutelglück": "Felicidad de bolsillo",
 });

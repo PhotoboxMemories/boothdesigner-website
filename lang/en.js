@@ -2172,4 +2172,5 @@ I18N.add('en', {
 "Buntstiftleiter": "Pencil ladder",
 "Zittergras": "Quaking grass",
 "Lina": "Lina",
+"Beutelglück": "Pouch of joy",
 });

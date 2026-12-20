@@ -2172,4 +2172,5 @@ I18N.add('it', {
 "Buntstiftleiter": "Scala di matite",
 "Zittergras": "Erba tremolina",
 "Lina": "Lina",
+"Beutelglück": "Felicità nel marsupio",
 });

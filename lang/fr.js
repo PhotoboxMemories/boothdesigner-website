@@ -2172,4 +2172,5 @@ I18N.add('fr', {
 "Buntstiftleiter": "Échelle de crayons",
 "Zittergras": "Brize tremblante",
 "Lina": "Lina",
+"Beutelglück": "Bonheur en poche",
 });
