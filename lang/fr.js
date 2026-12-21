@@ -2173,4 +2173,6 @@ I18N.add('fr', {
 "Zittergras": "Brize tremblante",
 "Lina": "Lina",
 "Beutelglück": "Bonheur en poche",
+"Wachtelnest": "Nid de cailles",
+"#lorenzostern": "#lorenzpaques",
 });

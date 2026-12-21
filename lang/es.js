@@ -2173,4 +2173,6 @@ I18N.add('es', {
 "Zittergras": "Hierba temblona",
 "Lina": "Lina",
 "Beutelglück": "Felicidad de bolsillo",
+"Wachtelnest": "Nido de codornices",
+"#lorenzostern": "#lorenzpascua",
 });

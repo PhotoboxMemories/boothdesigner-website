@@ -2174,4 +2174,6 @@ I18N.add('tr', {
 "Zittergras": "Titrek çimen",
 "Lina": "Lina",
 "Beutelglück": "Kese mutluluğu",
+"Wachtelnest": "Bıldırcın yuvası",
+"#lorenzostern": "#lorenzpaskalya",
 });
