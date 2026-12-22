@@ -2175,4 +2175,7 @@ I18N.add('en', {
 "Beutelglück": "Pouch of joy",
 "Wachtelnest": "Quail nest",
 "#lorenzostern": "#lorenzeaster",
+"Federboa": "Feather boa",
+"Marie sagt Ja": "Marie says yes",
+"#mariesagtja": "#mariesaysyes",
 });

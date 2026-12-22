@@ -2176,4 +2176,7 @@ I18N.add('tr', {
 "Beutelglück": "Kese mutluluğu",
 "Wachtelnest": "Bıldırcın yuvası",
 "#lorenzostern": "#lorenzpaskalya",
+"Federboa": "Tüylü boa",
+"Marie sagt Ja": "Marie evet diyor",
+"#mariesagtja": "#marieevetdiyor",
 });

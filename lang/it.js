@@ -2175,4 +2175,7 @@ I18N.add('it', {
 "Beutelglück": "Felicità nel marsupio",
 "Wachtelnest": "Nido di quaglie",
 "#lorenzostern": "#lorenzpasqua",
+"Federboa": "Boa di piume",
+"Marie sagt Ja": "Marie dice sì",
+"#mariesagtja": "#mariedicesi",
 });

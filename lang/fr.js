@@ -2175,4 +2175,7 @@ I18N.add('fr', {
 "Beutelglück": "Bonheur en poche",
 "Wachtelnest": "Nid de cailles",
 "#lorenzostern": "#lorenzpaques",
+"Federboa": "Boa de plumes",
+"Marie sagt Ja": "Marie dit oui",
+"#mariesagtja": "#marieditoui",
 });
