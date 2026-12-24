@@ -2233,4 +2233,7 @@ I18N.add('fr', {
 "Holzbausteine": "Cubes en bois",
 "WIR FEIERN": "ON FAIT LA FÊTE",
 "Finn wird 5": "Finn a 5 ans",
+"Quietschfidel": "Canards en fête",
+"Kostümfest": "Bal costumé",
+"#quietschfidel": "#canardsenfete",
 });

@@ -2233,4 +2233,7 @@ I18N.add('it', {
 "Holzbausteine": "Blocchi di legno",
 "WIR FEIERN": "SI FESTEGGIA",
 "Finn wird 5": "Finn compie 5 anni",
+"Quietschfidel": "Paperelle in festa",
+"Kostümfest": "Festa in maschera",
+"#quietschfidel": "#paperelleinfesta",
 });

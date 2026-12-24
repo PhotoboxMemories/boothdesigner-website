@@ -2233,4 +2233,7 @@ I18N.add('es', {
 "Holzbausteine": "Bloques de madera",
 "WIR FEIERN": "CELEBRAMOS",
 "Finn wird 5": "Finn cumple 5",
+"Quietschfidel": "Patitos de fiesta",
+"Kostümfest": "Fiesta disfraz",
+"#quietschfidel": "#patitosdefiesta",
 });

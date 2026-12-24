@@ -2234,4 +2234,7 @@ I18N.add('tr', {
 "Holzbausteine": "Ahşap Bloklar",
 "WIR FEIERN": "KUTLUYORUZ",
 "Finn wird 5": "Finn 5 yaşında",
+"Quietschfidel": "Neşeli Ördekler",
+"Kostümfest": "Kostüm Partisi",
+"#quietschfidel": "#neseliordekler",
 });

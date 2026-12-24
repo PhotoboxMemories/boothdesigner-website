@@ -2233,4 +2233,7 @@ I18N.add('en', {
 "Holzbausteine": "Wooden Blocks",
 "WIR FEIERN": "LET'S CELEBRATE",
 "Finn wird 5": "Finn turns 5",
+"Quietschfidel": "Just Ducky",
+"Kostümfest": "Costume Party",
+"#quietschfidel": "#justducky",
 });
