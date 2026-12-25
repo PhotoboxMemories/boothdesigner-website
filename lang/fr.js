@@ -2236,4 +2236,6 @@ I18N.add('fr', {
 "Quietschfidel": "Canards en fête",
 "Kostümfest": "Bal costumé",
 "#quietschfidel": "#canardsenfete",
+"Schirmhimmel": "Ciel de parapluies",
+"#sommerfest2027": "#fetedete2027",
 });

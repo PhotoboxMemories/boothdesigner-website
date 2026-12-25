@@ -2236,4 +2236,6 @@ I18N.add('it', {
 "Quietschfidel": "Paperelle in festa",
 "Kostümfest": "Festa in maschera",
 "#quietschfidel": "#paperelleinfesta",
+"Schirmhimmel": "Cielo di ombrelli",
+"#sommerfest2027": "#festadestate2027",
 });

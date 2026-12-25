@@ -2237,4 +2237,6 @@ I18N.add('tr', {
 "Quietschfidel": "Neşeli Ördekler",
 "Kostümfest": "Kostüm Partisi",
 "#quietschfidel": "#neseliordekler",
+"Schirmhimmel": "Şemsiyeli Gökyüzü",
+"#sommerfest2027": "#yazsenligi2027",
 });

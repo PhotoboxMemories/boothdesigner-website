@@ -2236,4 +2236,6 @@ I18N.add('en', {
 "Quietschfidel": "Just Ducky",
 "Kostümfest": "Costume Party",
 "#quietschfidel": "#justducky",
+"Schirmhimmel": "Umbrella Sky",
+"#sommerfest2027": "#summerparty2027",
 });

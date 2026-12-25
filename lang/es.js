@@ -2236,4 +2236,6 @@ I18N.add('es', {
 "Quietschfidel": "Patitos de fiesta",
 "Kostümfest": "Fiesta disfraz",
 "#quietschfidel": "#patitosdefiesta",
+"Schirmhimmel": "Cielo de paraguas",
+"#sommerfest2027": "#fiestadeverano2027",
 });
