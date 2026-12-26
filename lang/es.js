@@ -2238,4 +2238,7 @@ I18N.add('es', {
 "#quietschfidel": "#patitosdefiesta",
 "Schirmhimmel": "Cielo de paraguas",
 "#sommerfest2027": "#fiestadeverano2027",
+"Zuckermandeln": "Peladillas",
+"#helenaskommunion": "#comuniondehelena",
+"Helena": "Helena",
 });

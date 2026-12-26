@@ -2238,4 +2238,7 @@ I18N.add('it', {
 "#quietschfidel": "#paperelleinfesta",
 "Schirmhimmel": "Cielo di ombrelli",
 "#sommerfest2027": "#festadestate2027",
+"Zuckermandeln": "Confetti alla mandorla",
+"#helenaskommunion": "#comunionedihelena",
+"Helena": "Helena",
 });

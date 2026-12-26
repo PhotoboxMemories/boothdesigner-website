@@ -2239,4 +2239,7 @@ I18N.add('tr', {
 "#quietschfidel": "#neseliordekler",
 "Schirmhimmel": "Şemsiyeli Gökyüzü",
 "#sommerfest2027": "#yazsenligi2027",
+"Zuckermandeln": "Badem Şekeri",
+"#helenaskommunion": "#helenaninkomunyonu",
+"Helena": "Helena",
 });

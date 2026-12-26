@@ -2238,4 +2238,7 @@ I18N.add('fr', {
 "#quietschfidel": "#canardsenfete",
 "Schirmhimmel": "Ciel de parapluies",
 "#sommerfest2027": "#fetedete2027",
+"Zuckermandeln": "Dragées",
+"#helenaskommunion": "#communiondhelena",
+"Helena": "Helena",
 });

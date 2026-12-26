@@ -2238,4 +2238,7 @@ I18N.add('en', {
 "#quietschfidel": "#justducky",
 "Schirmhimmel": "Umbrella Sky",
 "#sommerfest2027": "#summerparty2027",
+"Zuckermandeln": "Sugared Almonds",
+"#helenaskommunion": "#helenascommunion",
+"Helena": "Helena",
 });
