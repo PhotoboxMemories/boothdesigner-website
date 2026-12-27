@@ -2241,4 +2241,8 @@ I18N.add('en', {
 "Zuckermandeln": "Sugared Almonds",
 "#helenaskommunion": "#helenascommunion",
 "Helena": "Helena",
+"Blechroboter": "Tin Robots",
+"PRÜFUNG BESTANDEN": "EXAM PASSED",
+"Mission Abi": "Mission Finals",
+"#missionabi": "#missionfinals",
 });

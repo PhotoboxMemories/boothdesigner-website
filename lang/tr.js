@@ -2242,4 +2242,8 @@ I18N.add('tr', {
 "Zuckermandeln": "Badem Şekeri",
 "#helenaskommunion": "#helenaninkomunyonu",
 "Helena": "Helena",
+"Blechroboter": "Teneke Robotlar",
+"PRÜFUNG BESTANDEN": "SINAV BAŞARILDI",
+"Mission Abi": "Mezuniyet Görevi",
+"#missionabi": "#mezuniyetgorevi",
 });
