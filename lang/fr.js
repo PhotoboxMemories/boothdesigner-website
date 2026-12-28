@@ -2363,4 +2363,7 @@ I18N.add('fr', {
 "Resi & Xaver": "Resi & Xaver",
 "Nina & Samuel": "Nina & Samuel",
 "Mara & Julian": "Mara & Julian",
+"Schokohasen": "Lapins en chocolat",
+"Eiersuche": "Chasse aux œufs",
+"#eiersuche2027": "#chasseauxoeufs2027",
 });

@@ -2364,4 +2364,7 @@ I18N.add('tr', {
 "Resi & Xaver": "Resi & Xaver",
 "Nina & Samuel": "Nina & Samuel",
 "Mara & Julian": "Mara & Julian",
+"Schokohasen": "Çikolata Tavşanlar",
+"Eiersuche": "Yumurta Avı",
+"#eiersuche2027": "#yumurtaavi2027",
 });
