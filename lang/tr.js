@@ -2406,4 +2406,7 @@ I18N.add('tr', {
 "UNSER GROSSER ABEND": "BÜYÜK GECEMİZ",
 "Abiball": "Balo",
 "9. Juli 2027": "9 Temmuz 2027",
+"Knopfkiste": "Düğme Kutusu",
+"Kleiner Knopf": "Minik Düğme",
+"#kleinerknopf": "#minikdüğme",
 });

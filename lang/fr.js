@@ -2405,4 +2405,7 @@ I18N.add('fr', {
 "UNSER GROSSER ABEND": "NOTRE GRANDE SOIRÉE",
 "Abiball": "Le bal",
 "9. Juli 2027": "9 juillet 2027",
+"Knopfkiste": "Boîte à boutons",
+"Kleiner Knopf": "Bout de chou",
+"#kleinerknopf": "#boutdechou",
 });

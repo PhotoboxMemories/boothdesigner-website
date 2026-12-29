@@ -2405,4 +2405,7 @@ I18N.add('en', {
 "UNSER GROSSER ABEND": "OUR BIG NIGHT",
 "Abiball": "Prom",
 "9. Juli 2027": "9 July 2027",
+"Knopfkiste": "Button Box",
+"Kleiner Knopf": "Little Button",
+"#kleinerknopf": "#littlebutton",
 });
