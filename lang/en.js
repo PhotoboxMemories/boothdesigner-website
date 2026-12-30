@@ -2408,4 +2408,7 @@ I18N.add('en', {
 "Knopfkiste": "Button Box",
 "Kleiner Knopf": "Little Button",
 "#kleinerknopf": "#littlebutton",
+"Bücherwurm": "Bookworm",
+"Lilo": "Lilo",
+"#lilolerntlesen": "#lilolearnstoread",
 });

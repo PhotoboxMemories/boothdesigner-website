@@ -2408,4 +2408,7 @@ I18N.add('es', {
 "Knopfkiste": "Caja de botones",
 "Kleiner Knopf": "Botoncito",
 "#kleinerknopf": "#botoncito",
+"Bücherwurm": "Oruga lectora",
+"Lilo": "Lilo",
+"#lilolerntlesen": "#liloaprendealeer",
 });

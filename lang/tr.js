@@ -2409,4 +2409,7 @@ I18N.add('tr', {
 "Knopfkiste": "Düğme Kutusu",
 "Kleiner Knopf": "Minik Düğme",
 "#kleinerknopf": "#minikdüğme",
+"Bücherwurm": "Kitap Kurdu",
+"Lilo": "Lilo",
+"#lilolerntlesen": "#lilookumayıöğreniyor",
 });

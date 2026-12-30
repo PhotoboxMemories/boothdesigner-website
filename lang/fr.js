@@ -2408,4 +2408,7 @@ I18N.add('fr', {
 "Knopfkiste": "Boîte à boutons",
 "Kleiner Knopf": "Bout de chou",
 "#kleinerknopf": "#boutdechou",
+"Bücherwurm": "Chenille à lunettes",
+"Lilo": "Lilo",
+"#lilolerntlesen": "#liloapprendàlire",
 });
