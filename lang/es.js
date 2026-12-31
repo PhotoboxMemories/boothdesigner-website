@@ -2436,4 +2436,7 @@ I18N.add('es', {
 "SÜSSER SOMMER": "DULCE VERANO",
 "Eiszeit": "Helados",
 "31. Juli 2027": "31 de julio de 2027",
+"Sanddorn": "Espino amarillo",
+"Frostnacht": "Noche Helada",
+"#frostnacht2027": "#nochehelada2027",
 });

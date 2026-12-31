@@ -2436,4 +2436,7 @@ I18N.add('fr', {
 "SÜSSER SOMMER": "DOUX ÉTÉ",
 "Eiszeit": "Glaces",
 "31. Juli 2027": "31 juillet 2027",
+"Sanddorn": "Argousier",
+"Frostnacht": "Nuit de Givre",
+"#frostnacht2027": "#nuitdegivre2027",
 });

@@ -2436,4 +2436,7 @@ I18N.add('en', {
 "SÜSSER SOMMER": "SWEET SUMMER",
 "Eiszeit": "Ice Time",
 "31. Juli 2027": "31 July 2027",
+"Sanddorn": "Sea Buckthorn",
+"Frostnacht": "Frost Night",
+"#frostnacht2027": "#frostnight2027",
 });

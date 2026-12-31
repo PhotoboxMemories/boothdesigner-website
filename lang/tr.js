@@ -2437,4 +2437,7 @@ I18N.add('tr', {
 "SÜSSER SOMMER": "TATLI YAZ",
 "Eiszeit": "Dondurma",
 "31. Juli 2027": "31 Temmuz 2027",
+"Sanddorn": "Yabani İğde",
+"Frostnacht": "Ayaz Gecesi",
+"#frostnacht2027": "#ayazgecesi2027",
 });

@@ -2436,4 +2436,7 @@ I18N.add('it', {
 "SÜSSER SOMMER": "DOLCE ESTATE",
 "Eiszeit": "Gelato",
 "31. Juli 2027": "31 luglio 2027",
+"Sanddorn": "Olivello spinoso",
+"Frostnacht": "Notte di Gelo",
+"#frostnacht2027": "#nottedigelo2027",
 });
