@@ -2465,4 +2465,6 @@ I18N.add('en', {
 "31. DEZEMBER": "31 DECEMBER",
 "1. Januar": "1 January",
 "1. JANUAR": "1 JANUARY",
+"Glückspilz": "Lucky Mushroom",
+"Sektlaune": "Bubbly Mood",
 });

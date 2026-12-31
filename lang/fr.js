@@ -2465,4 +2465,6 @@ I18N.add('fr', {
 "31. DEZEMBER": "31 DÉCEMBRE",
 "1. Januar": "1er janvier",
 "1. JANUAR": "1ER JANVIER",
+"Glückspilz": "Champignon porte-bonheur",
+"Sektlaune": "Humeur pétillante",
 });

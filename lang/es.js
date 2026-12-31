@@ -2465,4 +2465,6 @@ I18N.add('es', {
 "31. DEZEMBER": "31 DE DICIEMBRE",
 "1. Januar": "1 de enero",
 "1. JANUAR": "1 DE ENERO",
+"Glückspilz": "Seta de la suerte",
+"Sektlaune": "Ánimo burbujeante",
 });

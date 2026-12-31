@@ -2465,4 +2465,6 @@ I18N.add('it', {
 "31. DEZEMBER": "31 DICEMBRE",
 "1. Januar": "1 gennaio",
 "1. JANUAR": "1 GENNAIO",
+"Glückspilz": "Fungo portafortuna",
+"Sektlaune": "Voglia di bollicine",
 });

@@ -2466,4 +2466,6 @@ I18N.add('tr', {
 "31. DEZEMBER": "31 ARALIK",
 "1. Januar": "1 Ocak",
 "1. JANUAR": "1 OCAK",
+"Glückspilz": "Uğurlu Mantar",
+"Sektlaune": "Şampanya Keyfi",
 });
