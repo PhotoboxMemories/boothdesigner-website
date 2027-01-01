@@ -2467,4 +2467,8 @@ I18N.add('es', {
 "1. JANUAR": "1 DE ENERO",
 "Glückspilz": "Seta de la suerte",
 "Sektlaune": "Ánimo burbujeante",
+"Halskrause": "Gorguera de payaso",
+"Helau": "¡Viva el",
+"& Alaaf!": "Carnaval!",
+"#helauundalaaf": "#vivaelcarnaval",
 });

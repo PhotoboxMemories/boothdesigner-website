@@ -2467,4 +2467,8 @@ I18N.add('fr', {
 "1. JANUAR": "1ER JANVIER",
 "Glückspilz": "Champignon porte-bonheur",
 "Sektlaune": "Humeur pétillante",
+"Halskrause": "Collerette de clown",
+"Helau": "Vive le",
+"& Alaaf!": "Carnaval !",
+"#helauundalaaf": "#vivelecarnaval",
 });

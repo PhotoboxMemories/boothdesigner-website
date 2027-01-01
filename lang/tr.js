@@ -2468,4 +2468,8 @@ I18N.add('tr', {
 "1. JANUAR": "1 OCAK",
 "Glückspilz": "Uğurlu Mantar",
 "Sektlaune": "Şampanya Keyfi",
+"Halskrause": "Palyaço Yakası",
+"Helau": "Yaşasın",
+"& Alaaf!": "Karnaval!",
+"#helauundalaaf": "#yasasinkarnaval",
 });

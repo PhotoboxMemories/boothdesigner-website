@@ -2467,4 +2467,8 @@ I18N.add('en', {
 "1. JANUAR": "1 JANUARY",
 "Glückspilz": "Lucky Mushroom",
 "Sektlaune": "Bubbly Mood",
+"Halskrause": "Clown Ruff",
+"Helau": "Happy",
+"& Alaaf!": "Carnival!",
+"#helauundalaaf": "#happycarnival",
 });
