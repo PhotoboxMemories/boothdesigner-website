@@ -9,7 +9,8 @@
   if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview/i.test(navigator.userAgent)) return;
   // Cloudflare Pages kürzt /agb.html zu /agb (seit dem Umzug 01.11.) – beide Schreibweisen zählen als dieselbe Seite
   // Sprachseiten /en/, /tr/ … (seit 03.11.) zählen als Startseite
-  const p = location.pathname.replace(/index\.html$/, '').replace(/^\/(en|tr|fr|es|it)\/$/, '/').replace(/^\/(agb|impressum|datenschutz)$/, '/$1.html');
+  // Anlass- und Formate-Seiten (/fotobox-…, seit 02.01.2027) ebenso
+  const p = location.pathname.replace(/index\.html$/, '').replace(/^\/fotobox-(vorlagen|formate)(\/.*)?$/, '/').replace(/^\/(en|tr|fr|es|it)\/$/, '/').replace(/^\/(agb|impressum|datenschutz)$/, '/$1.html');
   const seite = p.startsWith('/konto') ? '/konto/' : ['/', '/agb.html', '/impressum.html', '/datenschutz.html'].includes(p) ? p : null;
   if (!seite) return;
 
