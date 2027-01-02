@@ -2498,4 +2498,11 @@ I18N.add('en', {
 "Dunkler Verlauf": "Dark gradient",
 "in diesem Format aus": "off in this format",
 "Motiv": "Motif",
+"Naschkette": "Candy Necklace",
+"TEAM": "TEAM",
+"NELE": "NELE",
+"#nelesagtja": "#nelesaysyes",
+"Zuckerkette": "Candy necklace",
+"Zuckerarmband": "Candy bracelet",
+"Zuckerperlen": "Candy beads",
 });

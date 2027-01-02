@@ -2499,4 +2499,11 @@ I18N.add('tr', {
 "Dunkler Verlauf": "Koyu geçiş",
 "in diesem Format aus": "bu formatta kapalı",
 "Motiv": "Motif",
+"Naschkette": "Şeker Kolye",
+"TEAM": "TEAM",
+"NELE": "NELE",
+"#nelesagtja": "#neleevetdiyor",
+"Zuckerkette": "Şeker kolye",
+"Zuckerarmband": "Şeker bileklik",
+"Zuckerperlen": "Şeker boncuklar",
 });

@@ -2498,4 +2498,11 @@ I18N.add('es', {
 "Dunkler Verlauf": "Degradado oscuro",
 "in diesem Format aus": "desactivado en este formato",
 "Motiv": "Motivo",
+"Naschkette": "Collar de caramelos",
+"TEAM": "TEAM",
+"NELE": "NELE",
+"#nelesagtja": "#neledicesi",
+"Zuckerkette": "Collar de caramelos",
+"Zuckerarmband": "Pulsera de caramelos",
+"Zuckerperlen": "Cuentas de caramelo",
 });

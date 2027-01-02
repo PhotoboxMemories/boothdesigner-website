@@ -2498,4 +2498,11 @@ I18N.add('fr', {
 "Dunkler Verlauf": "Dégradé sombre",
 "in diesem Format aus": "désactivé dans ce format",
 "Motiv": "Motif",
+"Naschkette": "Collier de bonbons",
+"TEAM": "TEAM",
+"NELE": "NELE",
+"#nelesagtja": "#neleditoui",
+"Zuckerkette": "Collier de bonbons",
+"Zuckerarmband": "Bracelet de bonbons",
+"Zuckerperlen": "Perles de sucre",
 });

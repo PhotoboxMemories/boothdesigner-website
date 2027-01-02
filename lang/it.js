@@ -2498,4 +2498,11 @@ I18N.add('it', {
 "Dunkler Verlauf": "Sfumatura scura",
 "in diesem Format aus": "disattivato in questo formato",
 "Motiv": "Motivo",
+"Naschkette": "Collana di caramelle",
+"TEAM": "TEAM",
+"NELE": "NELE",
+"#nelesagtja": "#neledicesi",
+"Zuckerkette": "Collana di caramelle",
+"Zuckerarmband": "Braccialetto di caramelle",
+"Zuckerperlen": "Perline di zucchero",
 });
